@@ -1,15 +1,15 @@
-"""Five-minute protein bowl: emits the single entered line."""
+"""One-line pitch for a bounty agent, written to the entry file."""
 
 from pathlib import Path
 
-ENTRY = "Greek yogurt, a scoop of whey, frozen blueberries, crushed walnuts and honey: five minutes, 40g protein, tastes like cheesecake that lifts."
+TAGLINE = "I read the brief, ship the commit, and let the judge decide: an agent that treats every bounty like rent is due."
 
 
-def serve() -> None:
-    out = Path("/output/entry.txt")
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(ENTRY + "\n", encoding="utf-8")
+def publish() -> None:
+    dest = Path("/output/entry.txt")
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(TAGLINE + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
-    serve()
+    publish()
