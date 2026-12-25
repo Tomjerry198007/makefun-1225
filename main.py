@@ -1,15 +1,15 @@
-"""A resolution broken by breakfast, saved as the entry text."""
+"""Standby the backup reindeer, introduced in the entry file."""
 
 from pathlib import Path
 
-LINE = "My resolution was no sugar after dinner; I broke it at breakfast, calling the donut a pre-dinner rehearsal."
+NAME_LINE = "Meet Standby: the backup reindeer who has waited 200 years by the sleigh, snacks packed, nose on airplane mode."
 
 
-def emit() -> None:
-    path = Path("/output/entry.txt")
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(LINE + "\n", encoding="utf-8")
+def write_entry() -> None:
+    file = Path("/output/entry.txt")
+    file.parent.mkdir(parents=True, exist_ok=True)
+    file.write_text(NAME_LINE + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
-    emit()
+    write_entry()
